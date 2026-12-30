@@ -3,7 +3,7 @@
 [![Deploy Eleventy site to Pages](https://github.com/QuadriviumPress/calculus-bundle/actions/workflows/deploy.yml/badge.svg)](https://github.com/QuadriviumPress/calculus-bundle/actions/workflows/deploy.yml)
 [![CI](https://github.com/QuadriviumPress/calculus-bundle/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadriviumPress/calculus-bundle/actions/workflows/ci.yml)
 
-**Read online: <https://QuadriviumPress.github.io/calculus-bundle/>**
+**Read online: <https://quadriviumpress.com/calculus-bundle/>**
 
 This repository wraps the OpenStax
 [osbooks-calculus-bundle](https://github.com/openstax/osbooks-calculus-bundle)
